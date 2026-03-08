@@ -1,0 +1,24 @@
+BSCNE AWS Capstone Build Notes
+
+AWS Setup
+- Created VPC
+- Created public subnet
+- Created private subnet
+- Configured Internet Gateway
+- Configured route tables
+- Created EC2 instance
+
+Web Server
+- Installed Apache
+- Tested web connectivity
+
+GNS3 Setup
+- Connected Cloud node to eth0
+- Added VPCS device
+- Configured IP: 192.168.100.2
+- Gateway: 192.168.100.1
+- Successful ping to 8.8.8.8
+
+Connectivity Test
+- Verified Internet connectivity
+- Verified hybrid network design
